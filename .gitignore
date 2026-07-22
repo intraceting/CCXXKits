@@ -1,0 +1,44 @@
+# Visual Studio Code
+/.vscode
+#
+/build
+/tmp
+
+# ntlfs-manifest-begin
+src/sqlcipher/sqlcipher-4.12.0.tar.gz
+src/harfbuzz/harfbuzz-7.3.0.tar.xz
+src/krb/krb5-1.22.1.tar.gz
+src/openblas/OpenBLAS-0.3.23.tar.xz
+src/ffmpeg/ffmpeg-flv-4.1.tar.xz
+src/ffmpeg/FFmpeg-release-7.0.tar.xz
+src/qt5/qt-everywhere-src-5.12.8.tar.xz
+src/qt5/qt-everywhere-opensource-src-5.15.18.tar.xz
+src/openssl/openssl-3.5.6.tar.gz
+src/openssl/openssl-1.1.1s.tar.xz
+src/zlmediakit/ZLMediaKit-2025-0924.tar.xz
+src/libopus/opus-1.5.2.tar.gz
+src/libiconv/libiconv-1.18.tar.gz
+src/libicu/icu-release-76-1.tar.xz
+src/vpx/libvpx-1.15.2.tar.gz
+src/libarchive/libarchive-3.8.1.tar.xz
+src/PCL/pcl-1.12.1.tar.xz
+src/opencv/3rdparty_download/data/7505c44ca4eb54b4ab1e4777cb96ac05-face_landmark_model.dat
+src/opencv/3rdparty_download/ippicv/98ff71fc242d52db9cc538388e502f57-ippicv_2022.1.0_lnx_intel64_20250130_general.tgz
+src/opencv/3rdparty_download/ippicv/0f2745ff705ecae31176dad437608f6f-ippicv_2021.11.0_lnx_intel64_20240201_general.tgz
+src/opencv/3rdparty_download/ippicv/55d18247d8ef707f009b94f69d77b948-ippicv_2022.2.0_lnx_intel64_20250730_general.tgz
+src/opencv/opencv_contrib-4.10.0.tar.xz
+src/opencv/opencv_contrib-4.13.0.tar.gz
+src/opencv/opencv-4.12.0.tar.gz
+src/opencv/opencv-4.13.0.tar.gz
+src/opencv/opencv-4.10.0.tar.xz
+src/opencv/opencv_contrib-4.12.0.tar.gz
+src/gdb/gdb-16.2.tar.xz
+src/boost/boost-1.82.0.tar.xz
+src/cryptopp/cryptopp890.tar.xz
+src/onnx/v1.18.0.tar.gz
+src/cmake/CMake-3.26.4.tar.xz
+src/util-linux/util-linux-2.41.1.tar.gz
+src/protobuf/protobuf-32.0.tar.gz
+src/flann/flann-1.9.2.tar.xz
+# ntlfs-manifest-end
+
