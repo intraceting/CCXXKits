@@ -34,7 +34,7 @@ check_keyword()
 # $1 keywords
 # $2 word
 {
-    ${SHELLKITS_HOME}/tools/check-keyword.sh "$1" "$2"
+    ${SHELLKITS_HOME}/handy-utils/check-keyword.sh "$1" "$2"
 }
 
 #
@@ -43,7 +43,7 @@ CheckSTD()
 # $2 COMPILER
 # $3 STD
 {
-    ${SHELLKITS_HOME}/tools/check-$1-std.sh "$2" "$3"
+    ${SHELLKITS_HOME}/handy-utils/check-$1-std.sh "$2" "$3"
 }
 
 #Build flags.
