@@ -453,6 +453,7 @@ echo "在${C2X2K_TARGET_MACHINE}平台不支持ZLMediaKit, 跳过."
 fi 
 
 KIT_LIST+=("qt5")
+KIT_LIST+=("qt6")
 KIT_LIST+=("opencv")
 
 #
@@ -526,6 +527,12 @@ find \${SHELLDIR} -type f -name "*.pc" -exec sed -i "s#${PC_PREFIX_CODE}#\${SHEL
 cat >\${SHELLDIR}/qt5/bin/qt.conf <<QT_EOF
 [Paths]
 Prefix=\${SHELLDIR}/qt5
+QT_EOF
+
+#
+cat >\${SHELLDIR}/qt6/bin/qt.conf <<QT_EOF
+[Paths]
+Prefix=\${SHELLDIR}/qt6
 QT_EOF
 
 #

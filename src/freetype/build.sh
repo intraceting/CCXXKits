@@ -73,7 +73,8 @@ done
 echo "Building ${PROJECT_NAME}, ..."
 
 #
-SRC_FILE=${SHELLDIR}/freetype-2.13.0.tar.xz
+SRC_FILE=${SHELLDIR}/freetype-2.13.3.tar.xz
+#SRC_FILE=${SHELLDIR}/freetype-2.13.0.tar.xz
 #
 SRC_PATH=${C2X2K_BUILD_PATH}/${PROJECT_NAME}/
 
